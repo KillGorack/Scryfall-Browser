@@ -2,6 +2,7 @@
 godot/.godot/
 godot/android/
 godot/build/
+godot/dist/
 
 # Python
 __pycache__/

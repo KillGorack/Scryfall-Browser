@@ -16,19 +16,40 @@ print settings).
 
 ## Godot version
 
-Open `godot/` in Godot 4.7, then export the **Linux** preset (it writes to `godot/build/`). To install
-or update the build for your user (no sudo):
+### Install from a download
+
+Unpack `scryfall-browser-godot-<version>-linux-x86_64.tar.gz` and run its installer. You don't need
+admin rights or Godot:
 
 ```
-sh godot/linux/install.sh
+tar xzf scryfall-browser-godot-0.3.0-linux-x86_64.tar.gz
+cd scryfall-browser-godot-0.3.0-linux-x86_64
+./install.sh
 ```
 
 This puts the app in `~/.local/opt/scryfall-browser-godot`, adds the `scryfall-browser` command, and
-adds the menu entry. Your data in `~/.local/share/ScryfallBrowserGodot` is never touched.
+adds the menu entry.
+
+- **Upgrade:** run a newer download's `install.sh`.
+- **Uninstall:** run `./uninstall.sh` from the download folder.
+- Your data in `~/.local/share/ScryfallBrowserGodot` is never touched by either.
+
+### Build from source
+
+You need Godot 4.7 (the `godot` command) and its export templates (Editor > Manage Export Templates).
+
+```
+git clone git@github.com:KillGorack/Scryfall-Browser.git
+cd Scryfall-Browser
+sh godot/linux/build_linux.sh
+sh godot/dist/scryfall-browser-godot-0.3.0-linux-x86_64/install.sh
+```
+
+The version comes from `config/version` in `godot/project.godot`.
 
 ## Python version
 
-Run from source:
+It is kept as source and isn't installed. Run it from source:
 
 ```
 cd python
