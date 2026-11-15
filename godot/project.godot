@@ -1,0 +1,75 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Scryfall Browser"
+config/version="0.3.0"
+run/main_scene="res://main.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="ScryfallBrowserGodot"
+config/features=PackedStringArray("4.7", "Forward Plus")
+run/low_processor_mode=true
+config/icon="res://assets/icon.png"
+
+[autoload]
+
+Settings="*res://scripts/core/settings.gd"
+Style="*res://scripts/core/style.gd"
+Scryfall="*res://scripts/core/scryfall.gd"
+Sfx="*res://scripts/core/sfx.gd"
+Mana="*res://scripts/core/mana.gd"
+
+[display]
+
+window/size/viewport_width=1180
+window/size/viewport_height=760
+window/size/mode=3
+window/subwindows/embed_subwindows=false
+
+[gui]
+
+common/drop_mouse_on_gui_input_disabled=true
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+viewport/hdr_2d=true
+
+[shader_globals]
+
+beat={
+"type": "float",
+"value": 0.0
+}
+fx={
+"type": "float",
+"value": 1.0
+}
+ui_time={
+"type": "float",
+"value": 0.0
+}
+neon_a={
+"type": "color",
+"value": Color(0, 0.94, 1, 1)
+}
+neon_b={
+"type": "color",
+"value": Color(1, 0.17, 0.84, 1)
+}
+neon_c={
+"type": "color",
+"value": Color(1, 0.72, 0, 1)
+}

@@ -1,0 +1,18 @@
+# Godot
+godot/.godot/
+godot/android/
+godot/build/
+
+# Python
+__pycache__/
+*.pyc
+python/build/
+python/dist/
+python/temp/
+*.egg-info/
+.venv*/
+
+# Editors / OS
+.vscode/
+*.swp
+.directory
